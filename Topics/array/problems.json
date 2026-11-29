@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T11:36:15.641Z",
+  "updatedAt": "2026-11-29T13:40:03.391Z",
   "problems": [
     {
       "frontendId": "1",
@@ -544,6 +544,26 @@
           "path": "0055-jump-game/0055-jump-game.py",
           "sha": "511457e4e32d5dc0a5df7999e2a266e6247d94c5",
           "lastSyncedAt": "2026-11-28T11:36:15.641Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "56",
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "problemName": "0056-merge-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-intervals/",
+      "folderPath": "0056-merge-intervals/",
+      "readmePath": "0056-merge-intervals/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0056-merge-intervals.py",
+          "path": "0056-merge-intervals/0056-merge-intervals.py",
+          "sha": "402bb0347f6fbfb38103fb7b4fe66be388ffe62b",
+          "lastSyncedAt": "2026-11-29T13:40:03.391Z"
         }
       ]
     }
