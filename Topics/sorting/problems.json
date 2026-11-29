@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-22T08:48:18.412Z",
+  "updatedAt": "2026-11-29T13:40:03.391Z",
   "problems": [
     {
       "frontendId": "15",
@@ -104,6 +104,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.py",
           "sha": "5eb0d6d547537d8f8011147574eb4cd78ce569b9",
           "lastSyncedAt": "2026-11-22T08:48:18.412Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "56",
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "problemName": "0056-merge-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-intervals/",
+      "folderPath": "0056-merge-intervals/",
+      "readmePath": "0056-merge-intervals/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0056-merge-intervals.py",
+          "path": "0056-merge-intervals/0056-merge-intervals.py",
+          "sha": "402bb0347f6fbfb38103fb7b4fe66be388ffe62b",
+          "lastSyncedAt": "2026-11-29T13:40:03.391Z"
         }
       ]
     }
