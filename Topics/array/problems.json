@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T12:26:07.706Z",
+  "updatedAt": "2026-12-01T18:47:48.730Z",
   "problems": [
     {
       "frontendId": "1",
@@ -584,6 +584,26 @@
           "path": "0057-insert-interval/0057-insert-interval.py",
           "sha": "20c77ec249c84078c392ca406af1ea528bcd26b0",
           "lastSyncedAt": "2026-11-30T12:26:07.706Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "59",
+      "title": "Spiral Matrix II",
+      "slug": "spiral-matrix-ii",
+      "problemName": "0059-spiral-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix-ii/",
+      "folderPath": "0059-spiral-matrix-ii/",
+      "readmePath": "0059-spiral-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0059-spiral-matrix-ii.py",
+          "path": "0059-spiral-matrix-ii/0059-spiral-matrix-ii.py",
+          "sha": "3b7295c68d9858a77785df9806dc01be13644059",
+          "lastSyncedAt": "2026-12-01T18:47:48.730Z"
         }
       ]
     }
