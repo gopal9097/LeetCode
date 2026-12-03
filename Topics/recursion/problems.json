@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-23T03:07:58.872Z",
+  "updatedAt": "2026-12-03T14:52:58.201Z",
   "problems": [
     {
       "frontendId": "2",
@@ -144,6 +144,26 @@
           "path": "0050-powx-n/0050-powx-n.py",
           "sha": "63fa806adedbfe6f5c4cf2b2b1542f993ce104f9",
           "lastSyncedAt": "2026-11-23T03:07:58.872Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "60",
+      "title": "Permutation Sequence",
+      "slug": "permutation-sequence",
+      "problemName": "0060-permutation-sequence",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-sequence/",
+      "folderPath": "0060-permutation-sequence/",
+      "readmePath": "0060-permutation-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0060-permutation-sequence.py",
+          "path": "0060-permutation-sequence/0060-permutation-sequence.py",
+          "sha": "9673693699308171a541299e2dd45f2a5f7ca84b",
+          "lastSyncedAt": "2026-12-03T14:52:58.201Z"
         }
       ]
     }
