@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-15T12:52:48.292Z",
+  "updatedAt": "2026-12-04T07:59:14.367Z",
   "problems": [
     {
       "frontendId": "5",
@@ -224,6 +224,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.py",
           "sha": "477cb2207d63476a29cd2ea96b1e07f15021e39c",
           "lastSyncedAt": "2026-11-15T12:52:48.292Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "61",
+      "title": "Rotate List",
+      "slug": "rotate-list",
+      "problemName": "0061-rotate-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-list/",
+      "folderPath": "0061-rotate-list/",
+      "readmePath": "0061-rotate-list/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0061-rotate-list.py",
+          "path": "0061-rotate-list/0061-rotate-list.py",
+          "sha": "f09d44166736d12088ceba4b4c06845e19c366fe",
+          "lastSyncedAt": "2026-12-04T07:59:14.367Z"
         }
       ]
     }
