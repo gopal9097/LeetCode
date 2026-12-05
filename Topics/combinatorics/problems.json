@@ -5,7 +5,7 @@
     "name": "Combinatorics",
     "tagId": "61056"
   },
-  "updatedAt": "2026-12-05T14:26:01.027Z",
+  "updatedAt": "2026-12-05T14:26:14.548Z",
   "problems": [
     {
       "frontendId": "62",
@@ -23,7 +23,7 @@
           "filename": "0062-unique-paths.py",
           "path": "0062-unique-paths/0062-unique-paths.py",
           "sha": "1e3a53df13787e4982ac9eecade355ff752f9392",
-          "lastSyncedAt": "2026-12-05T14:26:01.027Z"
+          "lastSyncedAt": "2026-12-05T14:26:14.548Z"
         }
       ]
     }
