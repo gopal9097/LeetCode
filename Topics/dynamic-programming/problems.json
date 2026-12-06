@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-05T14:26:14.548Z",
+  "updatedAt": "2026-12-06T13:25:03.988Z",
   "problems": [
     {
       "frontendId": "5",
@@ -204,6 +204,26 @@
           "path": "0062-unique-paths/0062-unique-paths.py",
           "sha": "1e3a53df13787e4982ac9eecade355ff752f9392",
           "lastSyncedAt": "2026-12-05T14:26:14.548Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "63",
+      "title": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "problemName": "0063-unique-paths-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+      "folderPath": "0063-unique-paths-ii/",
+      "readmePath": "0063-unique-paths-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0063-unique-paths-ii.py",
+          "path": "0063-unique-paths-ii/0063-unique-paths-ii.py",
+          "sha": "fd75e39f59be5ba7bb41a8459bd821620de556f5",
+          "lastSyncedAt": "2026-12-06T13:25:03.988Z"
         }
       ]
     }
