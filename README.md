@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 61 | 11 | 38 | 12 |
+| 62 | 11 | 39 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 25 days | 28 days | 55 |
+| 26 days | 28 days | 56 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-25 | 1 |
@@ -165,16 +164,17 @@ def twoSum(nums, target):
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 30 | 49% |
+| Array | 31 | 50% |
 | String | 19 | 31% |
-| Two Pointers | 12 | 20% |
+| Two Pointers | 12 | 19% |
+| Dynamic Programming | 11 | 18% |
 | Math | 11 | 18% |
-| Dynamic Programming | 10 | 16% |
 | Hash Table | 9 | 15% |
 | Backtracking | 8 | 13% |
 | Recursion | 8 | 13% |
@@ -186,7 +186,7 @@ def twoSum(nums, target):
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 30 |
+| [Array](Topics/array/) | 31 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
@@ -194,7 +194,7 @@ def twoSum(nums, target):
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 10 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 11 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Table](Topics/hash-table/) | 9 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
@@ -202,7 +202,7 @@ def twoSum(nums, target):
 | [Linked List](Topics/linked-list/) | 7 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 11 |
-| [Matrix](Topics/matrix/) | 4 |
+| [Matrix](Topics/matrix/) | 5 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
