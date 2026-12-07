@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T13:25:03.988Z",
+  "updatedAt": "2026-12-07T10:30:55.325Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "0063-unique-paths-ii/0063-unique-paths-ii.py",
           "sha": "fd75e39f59be5ba7bb41a8459bd821620de556f5",
           "lastSyncedAt": "2026-12-06T13:25:03.988Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "64",
+      "title": "Minimum Path Sum",
+      "slug": "minimum-path-sum",
+      "problemName": "0064-minimum-path-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/",
+      "folderPath": "0064-minimum-path-sum/",
+      "readmePath": "0064-minimum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0064-minimum-path-sum.py",
+          "path": "0064-minimum-path-sum/0064-minimum-path-sum.py",
+          "sha": "8bf2fe7d907563ab0968dd9ccc0709bcefc3b628",
+          "lastSyncedAt": "2026-12-07T10:30:55.325Z"
         }
       ]
     }
