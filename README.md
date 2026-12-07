@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 62 | 11 | 39 | 12 |
+| 63 | 11 | 40 | 12 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 26 days | 28 days | 56 |
+| 27 days | 28 days | 57 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-23 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
@@ -165,28 +164,29 @@ def twoSum(nums, target):
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
+| 2026-12-07 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 31 | 50% |
-| String | 19 | 31% |
+| Array | 32 | 51% |
+| String | 19 | 30% |
+| Dynamic Programming | 12 | 19% |
 | Two Pointers | 12 | 19% |
-| Dynamic Programming | 11 | 18% |
-| Math | 11 | 18% |
-| Hash Table | 9 | 15% |
+| Math | 11 | 17% |
+| Hash Table | 9 | 14% |
 | Backtracking | 8 | 13% |
 | Recursion | 8 | 13% |
 | Linked List | 7 | 11% |
-| Sorting | 6 | 10% |
+| Matrix | 6 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 31 |
+| [Array](Topics/array/) | 32 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
@@ -194,7 +194,7 @@ def twoSum(nums, target):
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 11 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 12 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Table](Topics/hash-table/) | 9 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
@@ -202,7 +202,7 @@ def twoSum(nums, target):
 | [Linked List](Topics/linked-list/) | 7 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 11 |
-| [Matrix](Topics/matrix/) | 5 |
+| [Matrix](Topics/matrix/) | 6 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
