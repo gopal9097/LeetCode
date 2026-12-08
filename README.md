@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 63 | 11 | 40 | 12 |
+| 64 | 11 | 40 | 13 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 27 days | 28 days | 57 |
+| 28 days | 28 days | 58 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-24 | 1 |
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
 | 2026-11-27 | 1 |
@@ -165,13 +164,14 @@ def twoSum(nums, target):
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
+| 2026-12-08 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 51% |
-| String | 19 | 30% |
+| Array | 32 | 50% |
+| String | 20 | 31% |
 | Dynamic Programming | 12 | 19% |
 | Two Pointers | 12 | 19% |
 | Math | 11 | 17% |
@@ -179,7 +179,7 @@ def twoSum(nums, target):
 | Backtracking | 8 | 13% |
 | Recursion | 8 | 13% |
 | Linked List | 7 | 11% |
-| Matrix | 6 | 10% |
+| Matrix | 6 | 9% |
 
 ## Topics
 
@@ -211,7 +211,7 @@ def twoSum(nums, target):
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 19 |
+| [String](Topics/string/) | 20 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Trie](Topics/trie/) | 1 |
