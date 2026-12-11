@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-10T15:12:22.816Z",
+  "updatedAt": "2026-12-11T08:52:21.517Z",
   "problems": [
     {
       "frontendId": "43",
@@ -84,6 +84,26 @@
           "path": "0067-add-binary/0067-add-binary.py",
           "sha": "e5a487080e2be050c96a6453c59fc3247b295725",
           "lastSyncedAt": "2026-12-10T15:12:22.816Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "68",
+      "title": "Text Justification",
+      "slug": "text-justification",
+      "problemName": "0068-text-justification",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/text-justification/",
+      "folderPath": "0068-text-justification/",
+      "readmePath": "0068-text-justification/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0068-text-justification.py",
+          "path": "0068-text-justification/0068-text-justification.py",
+          "sha": "30c2bffbae9e6f10286664153fef704280d06ff6",
+          "lastSyncedAt": "2026-12-11T08:52:21.517Z"
         }
       ]
     }
