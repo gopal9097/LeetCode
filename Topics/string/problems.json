@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T08:52:21.517Z",
+  "updatedAt": "2026-12-14T10:05:34.108Z",
   "problems": [
     {
       "frontendId": "3",
@@ -444,6 +444,26 @@
           "path": "0068-text-justification/0068-text-justification.py",
           "sha": "30c2bffbae9e6f10286664153fef704280d06ff6",
           "lastSyncedAt": "2026-12-11T08:52:21.517Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "71",
+      "title": "Simplify Path",
+      "slug": "simplify-path",
+      "problemName": "0071-simplify-path",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/simplify-path/",
+      "folderPath": "0071-simplify-path/",
+      "readmePath": "0071-simplify-path/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0071-simplify-path.py",
+          "path": "0071-simplify-path/0071-simplify-path.py",
+          "sha": "fd159f943d4a31de24effbeb08841eb84f26ebad",
+          "lastSyncedAt": "2026-12-14T10:05:34.108Z"
         }
       ]
     }
