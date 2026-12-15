@@ -141,18 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 69 | 14 | 41 | 14 |
+| 71 | 14 | 43 | 14 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 33 days | 33 days | 63 |
+| 35 days | 35 days | 65 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-30 | 1 |
-| 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
@@ -165,21 +163,23 @@ def twoSum(nums, target):
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
+| 2026-12-14 | 1 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 49% |
-| String | 22 | 32% |
-| Math | 15 | 22% |
-| Dynamic Programming | 13 | 19% |
+| Array | 34 | 48% |
+| String | 24 | 34% |
+| Math | 15 | 21% |
+| Dynamic Programming | 14 | 20% |
 | Two Pointers | 12 | 17% |
 | Hash Table | 9 | 13% |
-| Backtracking | 8 | 12% |
-| Recursion | 8 | 12% |
+| Backtracking | 8 | 11% |
+| Recursion | 8 | 11% |
 | Linked List | 7 | 10% |
-| Matrix | 6 | 9% |
+| Matrix | 6 | 8% |
 
 ## Topics
 
@@ -194,7 +194,7 @@ def twoSum(nums, target):
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 13 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 14 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Table](Topics/hash-table/) | 9 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
@@ -212,8 +212,8 @@ def twoSum(nums, target):
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 6 |
-| [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 22 |
+| [Stack](Topics/stack/) | 4 |
+| [String](Topics/string/) | 24 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Trie](Topics/trie/) | 1 |
