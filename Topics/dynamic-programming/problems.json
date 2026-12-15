@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-13T10:50:29.223Z",
+  "updatedAt": "2026-12-15T04:25:49.850Z",
   "problems": [
     {
       "frontendId": "5",
@@ -264,6 +264,26 @@
           "path": "0070-climbing-stairs/0070-climbing-stairs.py",
           "sha": "ec69694e77f64e222a298e47ec8e3fea3de5079a",
           "lastSyncedAt": "2026-12-13T10:50:29.223Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "72",
+      "title": "Edit Distance",
+      "slug": "edit-distance",
+      "problemName": "0072-edit-distance",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/edit-distance/",
+      "folderPath": "0072-edit-distance/",
+      "readmePath": "0072-edit-distance/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0072-edit-distance.py",
+          "path": "0072-edit-distance/0072-edit-distance.py",
+          "sha": "0a231914fec21debb9e694be872799b960c1bdb7",
+          "lastSyncedAt": "2026-12-15T04:25:49.850Z"
         }
       ]
     }
