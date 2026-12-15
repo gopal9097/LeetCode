@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T10:05:34.108Z",
+  "updatedAt": "2026-12-15T04:25:49.850Z",
   "problems": [
     {
       "frontendId": "3",
@@ -464,6 +464,26 @@
           "path": "0071-simplify-path/0071-simplify-path.py",
           "sha": "fd159f943d4a31de24effbeb08841eb84f26ebad",
           "lastSyncedAt": "2026-12-14T10:05:34.108Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "72",
+      "title": "Edit Distance",
+      "slug": "edit-distance",
+      "problemName": "0072-edit-distance",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/edit-distance/",
+      "folderPath": "0072-edit-distance/",
+      "readmePath": "0072-edit-distance/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0072-edit-distance.py",
+          "path": "0072-edit-distance/0072-edit-distance.py",
+          "sha": "0a231914fec21debb9e694be872799b960c1bdb7",
+          "lastSyncedAt": "2026-12-15T04:25:49.850Z"
         }
       ]
     }
