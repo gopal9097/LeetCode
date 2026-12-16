@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 71 | 14 | 43 | 14 |
+| 72 | 14 | 44 | 14 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 35 days | 35 days | 65 |
+| 36 days | 36 days | 66 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
@@ -165,28 +164,29 @@ def twoSum(nums, target):
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 48% |
-| String | 24 | 34% |
+| Array | 35 | 49% |
+| String | 24 | 33% |
 | Math | 15 | 21% |
-| Dynamic Programming | 14 | 20% |
+| Dynamic Programming | 14 | 19% |
 | Two Pointers | 12 | 17% |
-| Hash Table | 9 | 13% |
+| Hash Table | 10 | 14% |
 | Backtracking | 8 | 11% |
 | Recursion | 8 | 11% |
 | Linked List | 7 | 10% |
-| Matrix | 6 | 8% |
+| Matrix | 7 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 34 |
+| [Array](Topics/array/) | 35 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
@@ -196,13 +196,13 @@ def twoSum(nums, target):
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 14 |
 | [Greedy](Topics/greedy/) | 4 |
-| [Hash Table](Topics/hash-table/) | 9 |
+| [Hash Table](Topics/hash-table/) | 10 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 7 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 15 |
-| [Matrix](Topics/matrix/) | 6 |
+| [Matrix](Topics/matrix/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
