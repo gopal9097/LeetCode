@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-07T10:30:55.325Z",
+  "updatedAt": "2026-12-16T04:16:51.775Z",
   "problems": [
     {
       "frontendId": "36",
@@ -124,6 +124,26 @@
           "path": "0064-minimum-path-sum/0064-minimum-path-sum.py",
           "sha": "8bf2fe7d907563ab0968dd9ccc0709bcefc3b628",
           "lastSyncedAt": "2026-12-07T10:30:55.325Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "73",
+      "title": "Set Matrix Zeroes",
+      "slug": "set-matrix-zeroes",
+      "problemName": "0073-set-matrix-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/set-matrix-zeroes/",
+      "folderPath": "0073-set-matrix-zeroes/",
+      "readmePath": "0073-set-matrix-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0073-set-matrix-zeroes.py",
+          "path": "0073-set-matrix-zeroes/0073-set-matrix-zeroes.py",
+          "sha": "eb1630bc768aca75ed7c40536f56a696eb919ca7",
+          "lastSyncedAt": "2026-12-16T04:16:51.775Z"
         }
       ]
     }
