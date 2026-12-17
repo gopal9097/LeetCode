@@ -5,7 +5,7 @@
     "name": "Quicksort",
     "tagId": "68362"
   },
-  "updatedAt": "2026-11-29T13:40:03.391Z",
+  "updatedAt": "2026-12-17T19:04:50.884Z",
   "problems": [
     {
       "frontendId": "56",
@@ -24,6 +24,26 @@
           "path": "0056-merge-intervals/0056-merge-intervals.py",
           "sha": "402bb0347f6fbfb38103fb7b4fe66be388ffe62b",
           "lastSyncedAt": "2026-11-29T13:40:03.391Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "0075-sort-colors/",
+      "readmePath": "0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0075-sort-colors.py",
+          "path": "0075-sort-colors/0075-sort-colors.py",
+          "sha": "b4bf95cb2c8410bdc362632c44a7e9bca86bbfcd",
+          "lastSyncedAt": "2026-12-17T19:04:50.884Z"
         }
       ]
     }
