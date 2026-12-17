@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-04T07:59:14.367Z",
+  "updatedAt": "2026-12-17T19:04:50.884Z",
   "problems": [
     {
       "frontendId": "5",
@@ -244,6 +244,26 @@
           "path": "0061-rotate-list/0061-rotate-list.py",
           "sha": "f09d44166736d12088ceba4b4c06845e19c366fe",
           "lastSyncedAt": "2026-12-04T07:59:14.367Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "0075-sort-colors/",
+      "readmePath": "0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0075-sort-colors.py",
+          "path": "0075-sort-colors/0075-sort-colors.py",
+          "sha": "b4bf95cb2c8410bdc362632c44a7e9bca86bbfcd",
+          "lastSyncedAt": "2026-12-17T19:04:50.884Z"
         }
       ]
     }
