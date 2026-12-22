@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T11:22:18.326Z",
+  "updatedAt": "2026-12-22T15:24:49.133Z",
   "problems": [
     {
       "frontendId": "36",
@@ -164,6 +164,26 @@
           "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.py",
           "sha": "1630e470c79df34ff8ec6d2f4eb65ae83e5fef38",
           "lastSyncedAt": "2026-12-17T11:22:18.326Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "79",
+      "title": "Word Search",
+      "slug": "word-search",
+      "problemName": "0079-word-search",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/word-search/",
+      "folderPath": "0079-word-search/",
+      "readmePath": "0079-word-search/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0079-word-search.py",
+          "path": "0079-word-search/0079-word-search.py",
+          "sha": "46aa8f889b11fdb992cbe0db2e0564e65404d11f",
+          "lastSyncedAt": "2026-12-22T15:24:49.133Z"
         }
       ]
     }
