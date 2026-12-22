@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 77 | 14 | 48 | 15 |
+| 78 | 14 | 49 | 15 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 41 days | 41 days | 71 |
+| 42 days | 42 days | 72 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
@@ -165,19 +164,20 @@ def twoSum(nums, target):
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 49% |
-| String | 25 | 32% |
+| Array | 39 | 50% |
+| String | 26 | 33% |
 | Math | 15 | 19% |
 | Dynamic Programming | 14 | 18% |
 | Two Pointers | 13 | 17% |
+| Backtracking | 11 | 14% |
 | Hash Table | 11 | 14% |
-| Backtracking | 10 | 13% |
-| Matrix | 8 | 10% |
+| Matrix | 9 | 12% |
 | Recursion | 8 | 10% |
 | Linked List | 7 | 9% |
 
@@ -186,14 +186,15 @@ def twoSum(nums, target):
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 38 |
-| [Backtracking](Topics/backtracking/) | 10 |
+| [Array](Topics/array/) | 39 |
+| [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 14 |
 | [Greedy](Topics/greedy/) | 4 |
@@ -203,7 +204,7 @@ def twoSum(nums, target):
 | [Linked List](Topics/linked-list/) | 7 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 15 |
-| [Matrix](Topics/matrix/) | 8 |
+| [Matrix](Topics/matrix/) | 9 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
@@ -214,7 +215,7 @@ def twoSum(nums, target):
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 7 |
 | [Stack](Topics/stack/) | 4 |
-| [String](Topics/string/) | 25 |
+| [String](Topics/string/) | 26 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Trie](Topics/trie/) | 1 |
