@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 80 | 14 | 51 | 15 |
+| 81 | 14 | 52 | 15 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 44 days | 44 days | 74 |
+| 45 days | 45 days | 75 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
@@ -165,21 +164,22 @@ def twoSum(nums, target):
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 41 | 51% |
-| String | 26 | 33% |
+| String | 26 | 32% |
 | Math | 15 | 19% |
-| Dynamic Programming | 14 | 18% |
-| Two Pointers | 14 | 18% |
+| Two Pointers | 15 | 19% |
+| Dynamic Programming | 14 | 17% |
 | Backtracking | 11 | 14% |
 | Hash Table | 11 | 14% |
 | Matrix | 9 | 11% |
+| Linked List | 8 | 10% |
 | Recursion | 8 | 10% |
-| Binary Search | 7 | 9% |
 
 ## Topics
 
@@ -201,7 +201,7 @@ def twoSum(nums, target):
 | [Hash Table](Topics/hash-table/) | 11 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 7 |
+| [Linked List](Topics/linked-list/) | 8 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 15 |
 | [Matrix](Topics/matrix/) | 9 |
@@ -219,6 +219,6 @@ def twoSum(nums, target):
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 14 |
+| [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
