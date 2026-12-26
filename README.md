@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 81 | 14 | 52 | 15 |
+| 82 | 15 | 52 | 15 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 45 days | 45 days | 75 |
+| 46 days | 46 days | 76 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
@@ -165,20 +164,21 @@ def twoSum(nums, target):
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 41 | 51% |
+| Array | 41 | 50% |
 | String | 26 | 32% |
-| Math | 15 | 19% |
-| Two Pointers | 15 | 19% |
+| Math | 15 | 18% |
+| Two Pointers | 15 | 18% |
 | Dynamic Programming | 14 | 17% |
-| Backtracking | 11 | 14% |
-| Hash Table | 11 | 14% |
+| Backtracking | 11 | 13% |
+| Hash Table | 11 | 13% |
+| Linked List | 9 | 11% |
 | Matrix | 9 | 11% |
-| Linked List | 8 | 10% |
 | Recursion | 8 | 10% |
 
 ## Topics
@@ -201,7 +201,7 @@ def twoSum(nums, target):
 | [Hash Table](Topics/hash-table/) | 11 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 8 |
+| [Linked List](Topics/linked-list/) | 9 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 15 |
 | [Matrix](Topics/matrix/) | 9 |
