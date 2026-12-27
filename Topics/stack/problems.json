@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-14T10:05:34.108Z",
+  "updatedAt": "2026-12-27T11:27:05.241Z",
   "problems": [
     {
       "frontendId": "20",
@@ -84,6 +84,26 @@
           "path": "0071-simplify-path/0071-simplify-path.py",
           "sha": "fd159f943d4a31de24effbeb08841eb84f26ebad",
           "lastSyncedAt": "2026-12-14T10:05:34.108Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "84",
+      "title": "Largest Rectangle in Histogram",
+      "slug": "largest-rectangle-in-histogram",
+      "problemName": "0084-largest-rectangle-in-histogram",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+      "folderPath": "0084-largest-rectangle-in-histogram/",
+      "readmePath": "0084-largest-rectangle-in-histogram/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0084-largest-rectangle-in-histogram.py",
+          "path": "0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.py",
+          "sha": "9217ceb1778637f306cf41f977619bc8ccd4f071",
+          "lastSyncedAt": "2026-12-27T11:27:05.241Z"
         }
       ]
     }
