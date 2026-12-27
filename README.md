@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 82 | 15 | 52 | 15 |
+| 83 | 15 | 52 | 16 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 46 days | 46 days | 76 |
+| 47 days | 47 days | 77 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
@@ -165,13 +164,14 @@ def twoSum(nums, target):
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 41 | 50% |
-| String | 26 | 32% |
+| Array | 42 | 51% |
+| String | 26 | 31% |
 | Math | 15 | 18% |
 | Two Pointers | 15 | 18% |
 | Dynamic Programming | 14 | 17% |
@@ -186,7 +186,7 @@ def twoSum(nums, target):
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 41 |
+| [Array](Topics/array/) | 42 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
@@ -207,14 +207,15 @@ def twoSum(nums, target):
 | [Matrix](Topics/matrix/) | 9 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Quicksort](Topics/quicksort/) | 2 |
+| [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 8 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 7 |
-| [Stack](Topics/stack/) | 4 |
+| [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 26 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
