@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-26T13:34:43.467Z",
+  "updatedAt": "2026-12-29T08:32:01.507Z",
   "problems": [
     {
       "frontendId": "2",
@@ -184,6 +184,26 @@
           "path": "0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.py",
           "sha": "5278679ef7bc2a3278f74bb56932ed9e748e3fea",
           "lastSyncedAt": "2026-12-26T13:34:43.467Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "86",
+      "title": "Partition List",
+      "slug": "partition-list",
+      "problemName": "0086-partition-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-list/",
+      "folderPath": "0086-partition-list/",
+      "readmePath": "0086-partition-list/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0086-partition-list.py",
+          "path": "0086-partition-list/0086-partition-list.py",
+          "sha": "2e0b10dfb55f5d39ab9ae9953f49dbb8901c353e",
+          "lastSyncedAt": "2026-12-29T08:32:01.507Z"
         }
       ]
     }
