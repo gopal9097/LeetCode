@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 86 | 15 | 53 | 18 |
+| 87 | 16 | 53 | 18 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 50 days | 50 days | 80 |
+| 51 days | 51 days | 81 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
@@ -165,20 +164,21 @@ def twoSum(nums, target):
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
 | 2026-12-30 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 43 | 50% |
+| Array | 44 | 51% |
 | String | 27 | 31% |
-| Dynamic Programming | 16 | 19% |
-| Two Pointers | 16 | 19% |
+| Two Pointers | 17 | 20% |
+| Dynamic Programming | 16 | 18% |
 | Math | 15 | 17% |
 | Backtracking | 11 | 13% |
 | Hash Table | 11 | 13% |
-| Linked List | 10 | 12% |
-| Matrix | 10 | 12% |
+| Linked List | 10 | 11% |
+| Matrix | 10 | 11% |
 | Recursion | 8 | 9% |
 
 ## Topics
@@ -186,7 +186,7 @@ def twoSum(nums, target):
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 43 |
+| [Array](Topics/array/) | 44 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
@@ -214,12 +214,12 @@ def twoSum(nums, target):
 | [Recursion](Topics/recursion/) | 8 |
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
-| [Sorting](Topics/sorting/) | 7 |
+| [Sorting](Topics/sorting/) | 8 |
 | [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 27 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 16 |
+| [Two Pointers](Topics/two-pointers/) | 17 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
