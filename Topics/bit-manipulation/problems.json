@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-21T14:19:08.562Z",
+  "updatedAt": "2027-01-01T15:37:48.123Z",
   "problems": [
     {
       "frontendId": "29",
@@ -64,6 +64,26 @@
           "path": "0078-subsets/0078-subsets.py",
           "sha": "0464c1e35625ec5144e9efbb651613cea39673ab",
           "lastSyncedAt": "2026-12-21T14:19:08.562Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "89",
+      "title": "Gray Code",
+      "slug": "gray-code",
+      "problemName": "0089-gray-code",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/gray-code/",
+      "folderPath": "0089-gray-code/",
+      "readmePath": "0089-gray-code/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0089-gray-code.py",
+          "path": "0089-gray-code/0089-gray-code.py",
+          "sha": "51e893fb42b9a9d03d14f16acd8446d78137f7ff",
+          "lastSyncedAt": "2027-01-01T15:37:48.123Z"
         }
       ]
     }
