@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-13T10:50:29.223Z",
+  "updatedAt": "2027-01-01T15:37:48.123Z",
   "problems": [
     {
       "frontendId": "2",
@@ -304,6 +304,26 @@
           "path": "0070-climbing-stairs/0070-climbing-stairs.py",
           "sha": "ec69694e77f64e222a298e47ec8e3fea3de5079a",
           "lastSyncedAt": "2026-12-13T10:50:29.223Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "89",
+      "title": "Gray Code",
+      "slug": "gray-code",
+      "problemName": "0089-gray-code",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/gray-code/",
+      "folderPath": "0089-gray-code/",
+      "readmePath": "0089-gray-code/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0089-gray-code.py",
+          "path": "0089-gray-code/0089-gray-code.py",
+          "sha": "51e893fb42b9a9d03d14f16acd8446d78137f7ff",
+          "lastSyncedAt": "2027-01-01T15:37:48.123Z"
         }
       ]
     }
