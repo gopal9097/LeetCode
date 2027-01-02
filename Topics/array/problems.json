@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T14:03:35.311Z",
+  "updatedAt": "2027-01-02T10:06:00.677Z",
   "problems": [
     {
       "frontendId": "1",
@@ -884,6 +884,26 @@
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.py",
           "sha": "9ece205b9dfc3f16cd7aca6935ae8ffb7b9feb9e",
           "lastSyncedAt": "2026-12-31T14:03:35.311Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "90",
+      "title": "Subsets II",
+      "slug": "subsets-ii",
+      "problemName": "0090-subsets-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+      "folderPath": "0090-subsets-ii/",
+      "readmePath": "0090-subsets-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0090-subsets-ii.py",
+          "path": "0090-subsets-ii/0090-subsets-ii.py",
+          "sha": "7649ce5c9e62cee731f8420081d8268537e3b45f",
+          "lastSyncedAt": "2027-01-02T10:06:00.677Z"
         }
       ]
     }
