@@ -141,17 +141,16 @@ def twoSum(nums, target):
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 88 | 16 | 54 | 18 |
+| 89 | 16 | 55 | 18 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 52 days | 52 days | 82 |
+| 53 days | 53 days | 83 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
@@ -165,18 +164,19 @@ def twoSum(nums, target):
 | 2026-12-30 | 1 |
 | 2026-12-31 | 1 |
 | 2027-01-01 | 1 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 44 | 50% |
-| String | 27 | 31% |
+| Array | 45 | 51% |
+| String | 27 | 30% |
 | Two Pointers | 17 | 19% |
 | Dynamic Programming | 16 | 18% |
 | Math | 16 | 18% |
-| Backtracking | 12 | 14% |
-| Hash Table | 11 | 13% |
+| Backtracking | 13 | 15% |
+| Hash Table | 11 | 12% |
 | Linked List | 10 | 11% |
 | Matrix | 10 | 11% |
 | Recursion | 8 | 9% |
@@ -186,10 +186,10 @@ def twoSum(nums, target):
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 44 |
-| [Backtracking](Topics/backtracking/) | 12 |
+| [Array](Topics/array/) | 45 |
+| [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Search](Topics/binary-search/) | 7 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
